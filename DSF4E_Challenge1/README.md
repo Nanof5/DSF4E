@@ -15,7 +15,7 @@ pip install -r requirements.txt
 All paths are relative, so the notebooks must be run with this folder as the working directory. Open each notebook in Jupyter or VS Code and choose **Run All**, in this order:
 
 | Step | Notebook | Reads | Writes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | `01_data_preparation.ipynb` | `data/customers_sales.csv`, file names in `10991360/` | `data/data_preparation_output.csv` |
 | 2 | `02_analysis.ipynb` | `data/data_preparation_output.csv`, DXF files | `data/analysis_output_full.csv`, `data/analysis_output_parts.csv` |
 | 3 | `03_plots.ipynb` | `data/data_preparation_output.csv`, `data/analysis_output_full.csv`, `data/analysis_output_parts.csv` | plots (shown in the notebook) |
@@ -26,7 +26,7 @@ Step 3 depends on the outputs of steps 1 and 2, step 4 only on the output of ste
 ## File contents
 
 | File / folder | Content |
-|---|---|
+| --- | --- |
 | `01_data_preparation.ipynb` | Corrects inconsistent customer names, adds parts without any sales, assigns customer IDs |
 | `02_analysis.ipynb` | Computes the features per part (geometry, extraction method, cutting time), exports the results and identifies outliers (z-score, IQR) |
 | `03_plots.ipynb` | Plots the features and the extraction method against the estimated cutting time, analyzes order quantities, automation and estimated workload per customer branch, and compares areas per part |
