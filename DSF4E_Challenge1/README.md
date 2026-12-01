@@ -32,6 +32,8 @@ Step 3 depends on the outputs of steps 1 and 2, step 4 only on the output of ste
 | `03_plots.ipynb` | Plots the features and the extraction method against the estimated cutting time, analyzes order quantities, automation and estimated workload per customer branch, and compares areas per part |
 | `04_correlation.ipynb` | Pearson and Spearman correlations of the geometric features, one entry per part |
 | `helpers.py` | Functions to read, measure and plot DXF files (bounding box, cutting length, holes, part area) |
+|`helpers_old.py`  | The original helpers.py file. Used to compare old and new results|
+|`helpers_analysis.ipynb`| Visualisations for comparing improvements in helpers.py|
 | `requirements.txt` | Required Python packages |
 | `10991360/` | 80 DXF drawings, `Geo (1).DXF` to `Geo (80).DXF` |
 | `data/customers_sales.csv` | Input: customer, branch, file name and order quantity |
