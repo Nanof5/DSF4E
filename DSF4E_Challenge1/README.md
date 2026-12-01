@@ -1,5 +1,4 @@
 # DSF4E Challenge 1: Explorative Data Analysis
-
 ## Required packages
 
 The code was run with Python 3.12.8. Install the packages from within this folder:
